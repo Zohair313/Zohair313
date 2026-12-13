@@ -2,75 +2,46 @@
 
 <h3 align="center">MERN Stack Developer | AI & Agentic Workflow Enthusiast</h3>
 
-
-
 ---
-
-
 
 ## 💫 About Me
 
 I'm a dedicated Full-Stack & AI Automation Developer focused on building fast, scalable, and intelligent web applications. With a strong foundation in the MERN Stack and .NET technologies, I bridge the gap between robust backend systems and modern AI-driven solutions.
 
-
-
 Beyond standard web development, I am deeply passionate about the AI Agentic ecosystem—building autonomous workflows, integrating language models, and developing custom developer tools to optimize efficiency.
-
-
 
 🎯 Focused on writing scalable code, building intelligent systems, and solving complex backend challenges.
 
-
-
 ⚡ Expert in MongoDB, Express.js, React.js, Node.js, and ASP.NET Core.
-
-
 
 🤖 Experienced in integrating LLMs, configuring MCP (Model Context Protocol) servers, and building custom CLI tools for developer automation.
 
-
-
 🚀 Always exploring the bleeding edge of AI automation and agentic workflows.
 
-
-
 ---
-
-
 
 ## 🚀 Featured Project: Interactive ASCII Reveal
 
 I built a dynamic, client-side ASCII image reveal component using **React, TypeScript, and HTML5 Canvas**. It converts any image into an interactive, high-contrast ASCII art matrix that reveals the original photo as you move your cursor!
 
-
-
 <div align="center">
-
   <img src="./ascii-demo.gif" alt="ASCII Reveal Demo GIF" width="600" />
-
 </div>
-
-
 
 ---
 
-
-
 ## 🐍 My GitHub Contribution 
 
-
-
 <div align="center">
-
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-
+  <br><br>
+  <img src="https://img.shields.io/static/v1?label=Lifetime%20tokens&message=9B&color=161b22&labelColor=161b22&style=for-the-badge" alt="Lifetime tokens" />
+  <img src="https://img.shields.io/static/v1?label=Peak%20tokens&message=562.7M&color=161b22&labelColor=161b22&style=for-the-badge" alt="Peak tokens" />
+  <img src="https://img.shields.io/static/v1?label=Longest%20task&message=12h%2054m&color=161b22&labelColor=161b22&style=for-the-badge" alt="Longest task" />
+  <img src="https://img.shields.io/static/v1?label=Top%20streak&message=62%20days&color=161b22&labelColor=161b22&style=for-the-badge" alt="Top streak" />
 </div>
 
-
-
 <br>
-
-
 
 ## 🌐 Connect With Me   
 <a href="https://www.linkedin.com/in/zohair-hussain-b4a92a370/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:zohairhussain.tms@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
