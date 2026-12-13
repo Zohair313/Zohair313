@@ -35,12 +35,11 @@ I built a dynamic, client-side ASCII image reveal component using **React, TypeS
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
   <br><br>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzohair313%2Fzohair313%2Frefs%2Fheads%2Fmain%2Fstats.json&query=%24.commits&label=Total%20commits&color=161b22&labelColor=161b22&style=for-the-badge" alt="Total commits" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzohair313%2Fzohair313%2Frefs%2Fheads%2Fmain%2Fstats.json&query=%24.contributions&label=Contributions&color=161b22&labelColor=161b22&style=for-the-badge" alt="Contributions" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzohair313%2Fzohair313%2Frefs%2Fheads%2Fmain%2Fstats.json&query=%24.currentStreak&label=Current%20streak&color=161b22&labelColor=161b22&style=for-the-badge" alt="Current streak" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzohair313%2Fzohair313%2Frefs%2Fheads%2Fmain%2Fstats.json&query=%24.longestStreak&label=Top%20streak&color=161b22&labelColor=161b22&style=for-the-badge" alt="Top streak" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FZohair313%2FZohair313%2Fmain%2Fstats.json&query=commits&label=Total%20commits&color=161b22&labelColor=161b22&style=for-the-badge" alt="Total commits" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FZohair313%2FZohair313%2Fmain%2Fstats.json&query=contributions&label=Contributions&color=161b22&labelColor=161b22&style=for-the-badge" alt="Contributions" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FZohair313%2FZohair313%2Fmain%2Fstats.json&query=currentStreak&label=Current%20streak&color=161b22&labelColor=161b22&style=for-the-badge" alt="Current streak" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FZohair313%2FZohair313%2Fmain%2Fstats.json&query=longestStreak&label=Top%20streak&color=161b22&labelColor=161b22&style=for-the-badge" alt="Top streak" />
 </div>
-
 <br>
 
 ## 🌐 Connect With Me   
