@@ -20,15 +20,7 @@ Beyond standard web development, I am deeply passionate about the AI Agentic eco
 
 ---
 
-## 🚀 Featured Project: Interactive ASCII Reveal
 
-I built a dynamic, client-side ASCII image reveal component using **React, TypeScript, and HTML5 Canvas**. It converts any image into an interactive, high-contrast ASCII art matrix that reveals the original photo as you move your cursor!
-
-<div align="center">
-  <img src="./ascii-demo.gif" alt="ASCII Reveal Demo GIF" width="600" />
-</div>
-
----
 
 ## 🐍 My GitHub Contribution 
 
